@@ -2,6 +2,9 @@
 
 Application Android de démonstration des modes de stockage sécurisé — développée en Java avec Material Design 3.
 
+<img width="316" height="580" alt="image" src="https://github.com/user-attachments/assets/308cc678-7e79-4f6b-903b-6247a0bfd5bd" />
+
+
 ---
 
 ## 📱 Aperçu
